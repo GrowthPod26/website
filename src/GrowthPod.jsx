@@ -129,9 +129,12 @@ function Header() {
             Growth Pod
           </a>
           <div className="links">
+            <a href="#home">Home</a>
+            <a href="#career">Career</a>
+            <a href="#services">Content</a>
             <a href="#services">Services</a>
             <a href="#about">About</a>
-            <a className="btn sm" href={CAL}>Book a call</a>
+            <a className="btn sm org" href={CAL}>Book a call</a>
           </div>
         </nav>
       </div>
@@ -141,10 +144,7 @@ function Header() {
 
 function Hero({ onPick }) {
   return (
-    <div className="wrap hero">
-      <span className="badge">
-        <span className="av">SS</span>A creative systems studio for D2C brands
-      </span>
+    <div className="wrap hero" id="home">
       <h1>Creative systems that grow D2C brands<i>.</i></h1>
       <p className="sub">
         We design the websites that convert and build the creative engine that feeds your ads and your Instagram. Strategy, shoots, edits and performance, run as one system.
@@ -316,9 +316,28 @@ function About() {
   );
 }
 
+function Career() {
+  return (
+    <section id="career">
+      <div className="wrap">
+        <p className="eyebrow">Careers</p>
+        <h2>Join the team.</h2>
+        <p className="lead">
+          We're always looking for sharp strategists, creatives, editors, and performance marketers who care about both craft and numbers.
+        </p>
+        <div className="cta" style={{ marginTop: 28 }}>
+          <a className="btn" href="mailto:snigdha@growthpod.in?subject=Careers%20at%20Growth%20Pod">
+            Send your portfolio <Arrow />
+          </a>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function Final() {
   return (
-    <div className="final">
+    <div className="final" id="contact">
       <div className="wrap">
         <h2>Let's build your growth system.</h2>
         <div className="cta" style={{ marginTop: 34 }}>
@@ -356,6 +375,7 @@ export default function GrowthPod() {
         <Services tab={tab} setTab={setTab} />
         <Quotes />
         <About />
+        <Career />
         <Final />
       </main>
       <Footer />
