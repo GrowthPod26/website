@@ -665,18 +665,29 @@
   }
   .cap-work-grid,
   .cap-hiring-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 12px;
+    grid-template-columns: 1fr;
+    gap: 14px;
+    margin-top: 28px;
   }
   .cap-work-card {
-    padding: 18px;
+    padding: 22px 20px;
+    gap: 10px;
+  }
+  .cap-role-row {
+    padding: 22px 0;
+    gap: 14px;
+  }
+  .cap-hiring-step {
+    padding-top: 16px;
+    gap: 10px;
   }
   .cap-life-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 10px;
+    margin-top: 28px;
   }
   .cap-life-slot {
-    height: 180px;
+    height: 160px;
   }
   .cap-life-slot.wide {
     grid-column: span 2;
@@ -698,6 +709,10 @@
   }
   .cap-pitch {
     padding: 0 20px 20px;
+  }
+  .cap-pitch-box {
+    padding: 32px 22px;
+    border-radius: 24px;
   }
   .cap-footer {
     padding: 20px 20px 28px;
