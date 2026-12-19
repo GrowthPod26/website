@@ -681,7 +681,19 @@
   .cap-life-slot.wide {
     grid-column: span 2;
   }
+  .cap-reviews-grid {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 14px;
+    margin-top: 32px;
+    padding: 8px 4px 14px;
+    -webkit-overflow-scrolling: touch;
+  }
   .cap-polaroid {
+    flex: 0 0 76%;
+    max-width: 280px;
+    scroll-snap-align: start;
     transform: none !important;
   }
   .cap-pitch {

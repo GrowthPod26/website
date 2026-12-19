@@ -387,7 +387,7 @@ export default function AboutPage({ onOpenCareer }) {
 
       <footer className="abp-footer">
         <span>Growth Pod — Creative Systems Studio · Mumbai</span>
-        <span>snigdha@growthpod.in · +91 75819 68901</span>
+        <span>snigdha@growthpod.in · +91 93266 01206</span>
       </footer>
     </div>
   );

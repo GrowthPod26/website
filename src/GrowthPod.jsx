@@ -453,7 +453,7 @@ function Final() {
         </div>
         <div className="contact">
           <a href="mailto:snigdha@growthpod.in">snigdha@growthpod.in</a>
-          <a href="tel:+917581968901">+91 75819 68901</a>
+          <a href="tel:+919326601206">+91 93266 01206</a>
           <a href="https://www.instagram.com/singh.snigdha">Instagram</a>
         </div>
       </div>

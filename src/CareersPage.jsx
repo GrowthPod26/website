@@ -28,25 +28,29 @@ const ROLES = [
     title: "Brand and content strategist",
     desc: "Personas, monthly creative strategy, shoot briefs, hooks that sell.",
     loc: "Mumbai · [Full-time]",
-    subject: "Application%20-%20Brand%20and%20content%20strategist",
+    href: "https://binary.so/REuM1hi",
+    external: true,
   },
   {
     title: "Creative and designer",
     desc: "Statics, carousels and websites, designed in Figma, built for D2C.",
     loc: "Mumbai · [Full-time]",
-    subject: "Application%20-%20Creative%20and%20designer",
+    href: "https://binary.so/IjDEbnm",
+    external: true,
   },
   {
     title: "Video editor",
     desc: "Reels and ad edits, hook variations, cuts that hold attention.",
     loc: "Mumbai · [Full-time]",
-    subject: "Application%20-%20Video%20editor",
+    href: "https://binary.so/YSRe2Kq",
+    external: true,
   },
   {
     title: "Performance marketer",
     desc: "Meta and Google Ads, creative testing, scaling what works.",
     loc: "Mumbai · [Full-time]",
-    subject: "Application%20-%20Performance%20marketer",
+    href: "https://binary.so/hH37tqI",
+    external: true,
   },
 ];
 
@@ -55,7 +59,7 @@ const REVIEWS = [
   { name: "Aditi", rot: "1.5deg", tag: false },
   { name: "Yash", rot: "-1deg", tag: false },
   { name: "Adrija", rot: "2deg", tag: true },
-  { name: "Sanobar", rot: "-1.5deg", tag: false },
+  { name: "Dev", rot: "-1.5deg", tag: false },
   { name: "Hritik", rot: "1deg", tag: false },
 ];
 
@@ -190,7 +194,9 @@ export default function CareersPage() {
             <a
               key={r.title}
               className="cap-role-row"
-              href={`mailto:snigdha@growthpod.in?subject=${r.subject}`}
+              href={r.href}
+              target={r.external ? "_blank" : undefined}
+              rel={r.external ? "noopener noreferrer" : undefined}
             >
               <div className="cap-role-left">
                 <h3>{r.title}</h3>
@@ -278,7 +284,7 @@ export default function CareersPage() {
             <span className="cap-dot">●</span>&nbsp; Life at Growth Pod
           </p>
           <h2 className="cap-h2">
-            Shoots, edits and too much chai<span className="cap-accent">.</span>
+            Shoots, edits and too much coffee<span className="cap-accent">.</span>
           </h2>
           <div className="cap-life-grid">
             {LIFE_SLOTS.map((s) => (
@@ -327,7 +333,7 @@ export default function CareersPage() {
 
       <footer className="cap-footer">
         <span>Growth Pod — Creative Systems Studio · Mumbai</span>
-        <span>snigdha@growthpod.in · +91 75819 68901</span>
+        <span>snigdha@growthpod.in · +91 93266 01206</span>
       </footer>
     </div>
   );

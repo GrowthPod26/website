@@ -6,23 +6,18 @@ const CAL = "https://calendly.com/snigdha-growthpod/30min";
 const FORMATS = ["All", "Reels", "UGC", "Shoots", "Ads"];
 
 const BRANDS = [
-  { id: "quad", num: "01", initials: "QD", name: "Quad" },
-  { id: "una", num: "02", initials: "UN", name: "Una" },
-  { id: "mindwise", num: "03", initials: "MW", name: "Mindwise" },
-  { id: "lmnop", num: "04", initials: "LM", name: "LMNOP" },
-  { id: "rome", num: "05", initials: "RB", name: "Rome Beauty" },
-  { id: "orby", num: "06", initials: "OH", name: "The Orby House" },
+  { id: "una", num: "01", initials: "UN", name: "Una" },
+  { id: "mindwise", num: "02", initials: "MW", name: "Mindwise" },
+  { id: "lmnop", num: "03", initials: "LM", name: "LMNOP" },
+  { id: "orby", num: "04", initials: "OH", name: "The Orby House" },
 ];
 
 const ALL_WORK = [
-  { label: "Quad · reel 1", brand: "Quad", format: "Reels" },
   { label: "Una · reel 1", brand: "Una", format: "UGC" },
   { label: "Mindwise · reel 1", brand: "Mindwise", format: "Reels" },
   { label: "LMNOP · reel 1", brand: "LMNOP", format: "Ads" },
-  { label: "Rome Beauty · reel 1", brand: "Rome Beauty", format: "Shoots" },
   { label: "The Orby House · reel 1", brand: "The Orby House", format: "Reels" },
   { label: "Una · reel 2", brand: "Una", format: "Ads" },
-  { label: "Quad · reel 2", brand: "Quad", format: "Shoots" },
 ];
 
 const ReelIcons = () => (
@@ -44,7 +39,7 @@ const ReelIcons = () => (
 );
 
 export default function ContentPage() {
-  const [selectedBrand, setSelectedBrand] = useState("quad");
+  const [selectedBrand, setSelectedBrand] = useState("una");
   const [selectedFormat, setSelectedFormat] = useState("All");
   const feedRef = useRef(null);
 
@@ -225,7 +220,7 @@ export default function ContentPage() {
 
       <footer className="cp-footer">
         <span>Growth Pod — Creative Systems Studio · Mumbai</span>
-        <span>snigdha@growthpod.in · +91 75819 68901</span>
+        <span>snigdha@growthpod.in · +91 93266 01206</span>
       </footer>
     </div>
   );
