@@ -4,6 +4,7 @@
   background: #F4F4F1;
   color: #121212;
   font-family: "Geist", Arial, sans-serif;
+  overflow-x: clip;
 }
 
 .crp-page a {
@@ -653,7 +654,22 @@
     padding: 0 20px;
   }
   .crp-hero {
-    padding: 48px 0 40px;
+    padding: 40px 0 36px;
+  }
+  .crp-hero-inner,
+  .crp-apply-inner,
+  .crp-faq-inner {
+    gap: 32px;
+  }
+  .crp-hero-left,
+  .crp-rules,
+  .crp-apply-left,
+  .crp-form,
+  .crp-faq-inner h2,
+  .crp-faq-list {
+    flex: 1 1 100%;
+    min-width: 0;
+    max-width: 100%;
   }
   .crp-hero-ctas {
     flex-direction: column;

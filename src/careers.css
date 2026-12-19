@@ -4,6 +4,7 @@
   background: #F4F4F1;
   color: #121212;
   font-family: "Geist", Arial, sans-serif;
+  overflow-x: clip;
 }
 
 .cap-page a {
@@ -641,7 +642,18 @@
     padding: 0 20px;
   }
   .cap-hero {
-    padding: 48px 0 40px;
+    padding: 40px 0 36px;
+  }
+  .cap-hero-inner {
+    gap: 32px;
+  }
+  .cap-hero-left,
+  .cap-mosaic,
+  .cap-role-left,
+  .cap-role-right {
+    flex: 1 1 100%;
+    min-width: 0;
+    max-width: 100%;
   }
   .cap-hero-ctas,
   .cap-pitch-ctas {

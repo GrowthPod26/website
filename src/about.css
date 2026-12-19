@@ -4,6 +4,7 @@
   background: #F4F4F1;
   color: #121212;
   font-family: "Geist", Arial, sans-serif;
+  overflow-x: clip;
 }
 
 .abp-wrap {
@@ -724,6 +725,14 @@
 @media (max-width: 640px) {
   .abp-wrap {
     padding: 0 20px;
+  }
+  .abp-hero-left,
+  .abp-route-card,
+  .abp-stop-copy,
+  .abp-team-card {
+    flex: 1 1 100%;
+    min-width: 0;
+    max-width: 100%;
   }
   .abp-row {
     grid-template-columns: 1fr;

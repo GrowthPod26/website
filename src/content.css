@@ -4,6 +4,7 @@
   background: #F4F4F1;
   color: #121212;
   font-family: "Geist", Arial, sans-serif;
+  overflow-x: clip;
 }
 
 .cp-wrap {
@@ -561,6 +562,12 @@
   }
   .cp-hero {
     padding: 40px 0 32px;
+  }
+  .cp-hero-side,
+  .cp-stage-left {
+    flex: 1 1 100%;
+    min-width: 0;
+    max-width: 100%;
   }
   .cp-stage {
     padding: 48px 0;
