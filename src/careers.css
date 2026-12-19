@@ -663,6 +663,24 @@
   .cap-life {
     padding: 20px 0 56px;
   }
+  .cap-work-grid,
+  .cap-hiring-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .cap-work-card {
+    padding: 18px;
+  }
+  .cap-life-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .cap-life-slot {
+    height: 180px;
+  }
+  .cap-life-slot.wide {
+    grid-column: span 2;
+  }
   .cap-polaroid {
     transform: none !important;
   }

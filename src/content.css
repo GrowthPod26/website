@@ -574,7 +574,8 @@
     padding: 56px 0;
   }
   .cp-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
   }
   .cp-banner-wrap {
     padding: 0 20px 20px;
