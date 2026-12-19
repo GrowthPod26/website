@@ -1,0 +1,660 @@
+@import url("https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Geist:wght@400;500;600;700&display=swap");
+
+.crp-page {
+  background: #F4F4F1;
+  color: #121212;
+  font-family: "Geist", Arial, sans-serif;
+}
+
+.crp-page a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.crp-wrap {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.crp-dot {
+  color: #FF5B2E;
+}
+
+.crp-accent {
+  color: #FF5B2E;
+}
+
+/* Hero */
+.crp-hero {
+  padding: 72px 0 56px;
+}
+
+.crp-hero-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.crp-hero-left {
+  flex: 1 1 600px;
+}
+
+.crp-eyebrow {
+  margin: 0;
+  font-family: "Geist Mono", "Courier New", monospace;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #4A4A45;
+}
+
+.crp-eyebrow-sm {
+  font-size: 12px;
+}
+
+.crp-eyebrow-light {
+  color: #BDBDB6;
+}
+
+.crp-hero-left h1 {
+  margin: 14px 0 0;
+  font-size: clamp(48px, 7vw, 104px);
+  line-height: 0.95;
+  letter-spacing: -0.055em;
+  font-weight: 700;
+  max-width: none;
+}
+
+.crp-hero-sub {
+  margin: 24px 0 0;
+  font-size: 19px;
+  line-height: 1.5;
+  color: #4A4A45;
+  max-width: 540px;
+}
+
+.crp-hero-ctas {
+  margin-top: 28px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.crp-btn-org {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #FF5B2E;
+  color: #121212;
+  padding: 16px 24px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.crp-btn-org:hover {
+  opacity: 0.92;
+}
+
+.crp-btn-out {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #121212;
+  color: #121212;
+  padding: 15px 24px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.crp-btn-out:hover {
+  background: rgba(18, 18, 18, 0.05);
+}
+
+.crp-rules {
+  flex: 0 1 380px;
+  background: #121212;
+  color: #F4F4F1;
+  border-radius: 20px;
+  padding: 28px;
+}
+
+.crp-rules-label {
+  margin: 0;
+  font-family: "Geist Mono", "Courier New", monospace;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #BDBDB6;
+}
+
+.crp-rules-list {
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  font-size: 16px;
+  line-height: 1.45;
+}
+
+.crp-rules-list li {
+  display: flex;
+  gap: 12px;
+}
+
+.crp-rules-num {
+  font-family: "Geist Mono", "Courier New", monospace;
+  color: #FF5B2E;
+  flex-shrink: 0;
+}
+
+/* 4-step strip */
+.crp-steps {
+  border-top: 1px solid #D3D3CC;
+  border-bottom: 1px solid #D3D3CC;
+  background: #FFFFFF;
+}
+
+.crp-steps-grid {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 36px 24px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 28px;
+}
+
+.crp-step-num {
+  margin: 0;
+  font-family: "Geist Mono", "Courier New", monospace;
+  font-size: 12px;
+  color: #FF5B2E;
+}
+
+.crp-step h3 {
+  margin: 8px 0 6px;
+  font-size: 22px;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.crp-step p:last-child {
+  margin: 0;
+  color: #4A4A45;
+  line-height: 1.5;
+  font-size: 16px;
+}
+
+/* Campaigns */
+.crp-campaigns {
+  padding: 80px 0;
+}
+
+.crp-camp-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+
+.crp-camp-head h2 {
+  margin: 12px 0 0;
+  font-size: clamp(40px, 5vw, 72px);
+  line-height: 1;
+  letter-spacing: -0.05em;
+  font-weight: 700;
+  max-width: none;
+}
+
+.crp-filters {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.crp-filter-btn {
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 999px;
+  font-family: inherit;
+  font-size: 14px;
+  cursor: pointer;
+  border: 1px solid #121212;
+  background: transparent;
+  color: #121212;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.crp-filter-btn.active {
+  background: #121212;
+  color: #F4F4F1;
+  font-weight: 600;
+}
+
+.crp-camp-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.crp-card {
+  background: #FFFFFF;
+  border: 1px solid #D3D3CC;
+  border-radius: 18px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.crp-card-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  background: #E4E4DE;
+}
+
+.crp-card-placeholder {
+  position: absolute;
+  inset: 0;
+  background: #E4E4DE;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Geist Mono", "Courier New", monospace;
+  font-size: 12px;
+  color: #4A4A45;
+}
+
+.crp-pill-cat {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background: #121212;
+  color: #F4F4F1;
+  font-family: "Geist Mono", "Courier New", monospace;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 6px 10px;
+  border-radius: 999px;
+}
+
+.crp-pill-status {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  background: #FF5B2E;
+  color: #121212;
+  font-family: "Geist Mono", "Courier New", monospace;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 6px 10px;
+  border-radius: 999px;
+}
+
+.crp-card-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  flex: 1;
+}
+
+.crp-card-brand {
+  margin: 0;
+  font-family: "Geist Mono", "Courier New", monospace;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #4A4A45;
+}
+
+.crp-card-title {
+  margin: 6px 0 0;
+  font-size: 22px;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+}
+
+.crp-card-meta {
+  margin: 0;
+  display: grid;
+  grid-template-columns: 88px minmax(0, 1fr);
+  gap: 8px 12px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.crp-card-meta dt {
+  font-family: "Geist Mono", "Courier New", monospace;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #4A4A45;
+  padding-top: 2px;
+}
+
+.crp-card-meta dd {
+  margin: 0;
+}
+
+.crp-card-meta dd.crp-pay {
+  font-weight: 700;
+}
+
+.crp-card-cta {
+  margin-top: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 48px;
+  background: #121212;
+  color: #F4F4F1 !important;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.crp-card-cta:hover {
+  background: #272724;
+}
+
+/* Apply section */
+.crp-apply {
+  background: #121212;
+  color: #F4F4F1;
+  padding: 88px 0;
+}
+
+.crp-apply-inner {
+  display: flex;
+  gap: 56px;
+  flex-wrap: wrap;
+}
+
+.crp-apply-left {
+  flex: 1 1 360px;
+}
+
+.crp-apply-left h2 {
+  margin: 12px 0 0;
+  font-size: clamp(40px, 5vw, 72px);
+  line-height: 1;
+  letter-spacing: -0.05em;
+  font-weight: 700;
+  max-width: none;
+}
+
+.crp-apply-sub {
+  margin: 20px 0 0;
+  font-size: 18px;
+  line-height: 1.5;
+  color: #BDBDB6;
+  max-width: 420px;
+}
+
+.crp-applying-box {
+  margin-top: 28px;
+  border: 1px solid #3A3A37;
+  border-radius: 16px;
+  padding: 18px;
+}
+
+.crp-applying-label {
+  margin: 0;
+  font-family: "Geist Mono", "Courier New", monospace;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #BDBDB6;
+}
+
+.crp-applying-val {
+  margin: 6px 0 0;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.crp-form {
+  flex: 1 1 520px;
+  background: #F4F4F1;
+  color: #121212;
+  border-radius: 20px;
+  padding: 28px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.crp-field-full {
+  grid-column: 1 / -1;
+}
+
+.crp-label {
+  display: block;
+  font-family: "Geist Mono", "Courier New", monospace;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #4A4A45;
+  margin-bottom: 6px;
+}
+
+.crp-input,
+.crp-select {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 48px;
+  border: 1px solid #BDBDB6;
+  border-radius: 12px;
+  padding: 12px 14px;
+  font: inherit;
+  font-size: 16px;
+  background: #FFFFFF;
+  color: #121212;
+}
+
+.crp-input::placeholder {
+  color: #6B6B64;
+}
+
+.crp-check {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  font-size: 14px;
+  line-height: 1.45;
+  color: #4A4A45;
+  cursor: pointer;
+}
+
+.crp-check input {
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  accent-color: #121212;
+  flex-shrink: 0;
+}
+
+.crp-submit {
+  grid-column: 1 / -1;
+  min-height: 52px;
+  border: 0;
+  border-radius: 999px;
+  background: #FF5B2E;
+  color: #121212;
+  font: inherit;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.crp-submit:hover {
+  opacity: 0.94;
+}
+
+.crp-form-note {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-family: "Geist Mono", "Courier New", monospace;
+  font-size: 13px;
+  color: #121212;
+}
+
+/* FAQ */
+.crp-faq {
+  padding: 80px 0;
+}
+
+.crp-faq-inner {
+  display: flex;
+  gap: 56px;
+  flex-wrap: wrap;
+}
+
+.crp-faq-inner h2 {
+  flex: 1 1 300px;
+  margin: 0;
+  font-size: clamp(36px, 4vw, 56px);
+  line-height: 1;
+  letter-spacing: -0.05em;
+  font-weight: 700;
+  max-width: none;
+}
+
+.crp-faq-list {
+  flex: 2 1 560px;
+  border-top: 1px solid #121212;
+}
+
+.crp-faq-item {
+  border-bottom: 1px solid #D3D3CC;
+  padding: 20px 0;
+}
+
+.crp-faq-item summary {
+  font-size: 19px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.crp-faq-item p {
+  margin: 12px 0 0;
+  color: #4A4A45;
+  line-height: 1.55;
+  font-size: 16px;
+}
+
+/* For brands banner */
+.crp-brands {
+  padding: 0 0 64px;
+}
+
+.crp-brands-box {
+  background: #FF5B2E;
+  border-radius: 24px;
+  padding: 48px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.crp-brands-copy {
+  max-width: 640px;
+}
+
+.crp-brands-eyebrow {
+  margin: 0;
+  font-family: "Geist Mono", "Courier New", monospace;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #121212;
+}
+
+.crp-brands-copy h2 {
+  margin: 10px 0 0;
+  font-size: clamp(32px, 4vw, 56px);
+  line-height: 1;
+  letter-spacing: -0.05em;
+  color: #121212;
+  font-weight: 700;
+  max-width: none;
+}
+
+.crp-brands-copy p:last-child {
+  margin: 14px 0 0;
+  font-size: 17px;
+  line-height: 1.5;
+  color: #121212;
+}
+
+.crp-brands-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #121212;
+  color: #F4F4F1 !important;
+  padding: 16px 24px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.crp-brands-cta:hover {
+  background: #272724;
+}
+
+/* Footer */
+.crp-footer {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 24px 24px 32px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-family: "Geist Mono", "Courier New", monospace;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #4A4A45;
+}
+
+@media (max-width: 640px) {
+  .crp-hero {
+    padding: 48px 0 40px;
+  }
+
+  .crp-campaigns,
+  .crp-apply,
+  .crp-faq {
+    padding: 56px 0;
+  }
+
+  .crp-brands-box {
+    padding: 36px 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .crp-page * {
+    scroll-behavior: auto !important;
+  }
+}
+

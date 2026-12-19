@@ -1,6 +1,10 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import "./growthpod.css";
 import photo from "./snigdha.jpg";
+import ContentPage from "./ContentPage.jsx";
+import AboutPage from "./AboutPage.jsx";
+import CreatorsPage from "./CreatorsPage.jsx";
+import CareersPage from "./CareersPage.jsx";
 
 const CAL = "https://calendly.com/snigdha-growthpod/30min";
 
@@ -119,21 +123,71 @@ const Bullets = ({ items }) => (
   </ul>
 );
 
-function Header() {
+function Header({ page, onNavigate }) {
+  const goSection = (e, id) => {
+    e.preventDefault();
+    onNavigate("home", id);
+  };
+
+  const goCareer = (e) => {
+    e.preventDefault();
+    onNavigate("career");
+  };
+
+  const goContent = (e) => {
+    e.preventDefault();
+    onNavigate("content");
+  };
+
+  const goAbout = (e) => {
+    e.preventDefault();
+    onNavigate("about");
+  };
+
+  const goCreators = (e) => {
+    e.preventDefault();
+    onNavigate("creators");
+  };
+
   return (
     <header>
       <div className="wrap">
         <nav>
-          <a className="brand" href="#">
+          <a className="brand" href="#home" onClick={(e) => goSection(e, "home")}>
             <Logo />
             Growth Pod
           </a>
           <div className="links">
-            <a href="#home">Home</a>
-            <a href="#career">Career</a>
-            <a href="#services">Content</a>
-            <a href="#services">Services</a>
-            <a href="#about">About</a>
+            <a href="#home" onClick={(e) => goSection(e, "home")}>Home</a>
+            <a
+              href="#career"
+              className={page === "career" ? "active" : ""}
+              onClick={goCareer}
+            >
+              Career
+            </a>
+            <a
+              href="#content"
+              className={page === "content" ? "active" : ""}
+              onClick={goContent}
+            >
+              Content
+            </a>
+            <a
+              href="#creators"
+              className={page === "creators" ? "active" : ""}
+              onClick={goCreators}
+            >
+              Creators
+            </a>
+            <a href="#services" onClick={(e) => goSection(e, "services")}>Services</a>
+            <a
+              href="#about"
+              className={page === "about" ? "active" : ""}
+              onClick={goAbout}
+            >
+              About
+            </a>
             <a className="btn sm org" href={CAL}>Book a call</a>
           </div>
         </nav>
@@ -364,21 +418,84 @@ function Footer() {
   );
 }
 
+const getPageFromHash = () => {
+  if (window.location.hash === "#content") return "content";
+  if (window.location.hash === "#about") return "about";
+  if (window.location.hash === "#creators") return "creators";
+  if (window.location.hash === "#career" || window.location.hash === "#careers") return "career";
+  return "home";
+};
+
 export default function GrowthPod() {
   const [tab, setTab] = useState(0);
+  const [page, setPage] = useState(getPageFromHash);
+
+  useEffect(() => {
+    const onHash = () => {
+      setPage(getPageFromHash());
+    };
+    window.addEventListener("hashchange", onHash);
+    return () => window.removeEventListener("hashchange", onHash);
+  }, []);
+
+  const handleNavigate = (nextPage, sectionId) => {
+    if (
+      nextPage === "content" ||
+      nextPage === "about" ||
+      nextPage === "creators" ||
+      nextPage === "career"
+    ) {
+      setPage(nextPage);
+      window.history.replaceState(null, "", `#${nextPage}`);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      return;
+    }
+
+    setPage("home");
+    const targetHash = sectionId ? `#${sectionId}` : "#home";
+    window.history.replaceState(null, "", targetHash);
+    requestAnimationFrame(() => {
+      if (sectionId && sectionId !== "home") {
+        document.getElementById(sectionId)?.scrollIntoView({ behavior: "smooth" });
+      } else {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+    });
+  };
+
   return (
     <>
-      <Header />
-      <main>
-        <Hero onPick={setTab} />
-        <Gap />
-        <Services tab={tab} setTab={setTab} />
-        <Quotes />
-        <About />
-        <Career />
-        <Final />
-      </main>
-      <Footer />
+      <Header page={page} onNavigate={handleNavigate} />
+      {page === "content" ? (
+        <main>
+          <ContentPage />
+        </main>
+      ) : page === "about" ? (
+        <main>
+          <AboutPage onOpenCareer={() => handleNavigate("career")} />
+        </main>
+      ) : page === "creators" ? (
+        <main>
+          <CreatorsPage />
+        </main>
+      ) : page === "career" ? (
+        <main>
+          <CareersPage />
+        </main>
+      ) : (
+        <>
+          <main>
+            <Hero onPick={setTab} />
+            <Gap />
+            <Services tab={tab} setTab={setTab} />
+            <Quotes />
+            <About />
+            <Career />
+            <Final />
+          </main>
+          <Footer />
+        </>
+      )}
     </>
   );
 }

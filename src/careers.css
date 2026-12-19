@@ -1,0 +1,626 @@
+@import url("https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Geist:wght@400;500;600;700&display=swap");
+
+.cap-page {
+  background: #F4F4F1;
+  color: #121212;
+  font-family: "Geist", Arial, sans-serif;
+}
+
+.cap-page a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.cap-wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.cap-dot {
+  color: #FF5B2E;
+}
+
+.cap-accent {
+  color: #FF5B2E;
+}
+
+.cap-eyebrow {
+  margin: 0;
+  font-family: "Geist Mono", "Courier New", monospace;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #4A4A45;
+}
+
+.cap-eyebrow-light {
+  color: #BDBDB6;
+}
+
+/* Hero */
+.cap-hero {
+  padding: 72px 0 64px;
+}
+
+.cap-hero-inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 56px;
+  align-items: center;
+}
+
+.cap-hero-left {
+  flex: 999 1 480px;
+  min-width: 0;
+}
+
+.cap-hero-left h1 {
+  margin: 16px 0 0;
+  font-size: clamp(52px, 8vw, 104px);
+  line-height: 0.95;
+  letter-spacing: -0.055em;
+  font-weight: 700;
+  max-width: none;
+}
+
+.cap-hero-sub {
+  margin: 24px 0 0;
+  font-size: 20px;
+  line-height: 1.5;
+  color: #4A4A45;
+  max-width: 560px;
+}
+
+.cap-hero-ctas {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 32px;
+}
+
+.cap-btn-org {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #FF5B2E;
+  color: #121212;
+  padding: 16px 26px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.cap-btn-org:hover {
+  opacity: 0.92;
+}
+
+.cap-btn-out {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #121212;
+  color: #121212;
+  padding: 14px 24px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.cap-btn-out:hover {
+  background: rgba(18, 18, 18, 0.05);
+}
+
+.cap-mosaic {
+  flex: 1 1 380px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.cap-mosaic-slot {
+  aspect-ratio: 1 / 1;
+  background: #E6E6E0;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Geist Mono", "Courier New", monospace;
+  font-size: 12px;
+  color: #4A4A45;
+}
+
+.cap-mosaic-circle {
+  aspect-ratio: 1 / 1;
+  background: #121212;
+  border-radius: 50%;
+}
+
+.cap-mosaic-spot {
+  aspect-ratio: 1 / 1;
+  background: #FF5B2E;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 16px;
+}
+
+.cap-mosaic-spot-k {
+  margin: 0;
+  font-family: "Geist Mono", "Courier New", monospace;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #121212;
+}
+
+.cap-mosaic-spot-v {
+  margin: 2px 0 0;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.05;
+  color: #121212;
+}
+
+/* Ticker */
+.cap-ticker {
+  background: #121212;
+  color: #F4F4F1;
+  padding: 18px 0;
+  overflow: hidden;
+  white-space: nowrap;
+  font-family: "Geist Mono", "Courier New", monospace;
+  font-size: 15px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* How we work */
+.cap-work {
+  padding: 96px 0 40px;
+}
+
+.cap-h2 {
+  margin: 12px 0 0;
+  font-size: clamp(34px, 4.6vw, 56px);
+  line-height: 1.04;
+  letter-spacing: -0.045em;
+  font-weight: 700;
+  color: #121212;
+  max-width: none;
+}
+
+.cap-h2-light {
+  color: #F4F4F1;
+}
+
+.cap-work-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  margin-top: 40px;
+}
+
+.cap-work-card {
+  padding: 26px;
+  border: 1px solid #121212;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: #F4F4F1;
+}
+
+.cap-work-num {
+  margin: 0;
+  font-family: "Geist Mono", "Courier New", monospace;
+  font-size: 13px;
+  color: #4A4A45;
+}
+
+.cap-work-card h3 {
+  margin: 0;
+  font-size: 22px;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.cap-work-card p:last-child {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.55;
+  color: #4A4A45;
+}
+
+/* Open roles */
+.cap-roles {
+  padding: 72px 0;
+}
+
+.cap-roles-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.cap-roles-note {
+  margin: 0;
+  font-size: 16px;
+  color: #4A4A45;
+  max-width: 360px;
+  line-height: 1.5;
+}
+
+.cap-role-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  padding: 28px 0;
+  border-top: 1px solid #D3D3CC;
+  transition: opacity 0.15s ease;
+}
+
+.cap-role-row:hover {
+  opacity: 0.8;
+}
+
+.cap-role-left {
+  flex: 999 1 420px;
+  min-width: 0;
+}
+
+.cap-role-left h3 {
+  margin: 0;
+  font-size: clamp(22px, 2.6vw, 30px);
+  letter-spacing: -0.03em;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.cap-role-left p {
+  margin: 8px 0 0;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #4A4A45;
+}
+
+.cap-role-right {
+  flex: 1 1 220px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.cap-role-loc {
+  font-family: "Geist Mono", "Courier New", monospace;
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #4A4A45;
+}
+
+.cap-role-apply {
+  background: #121212;
+  color: #F4F4F1;
+  padding: 12px 20px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.cap-roles-end {
+  border-top: 1px solid #D3D3CC;
+}
+
+/* Reviews */
+.cap-reviews {
+  padding: 88px 0 96px;
+  background: #121212;
+  color: #F4F4F1;
+}
+
+.cap-reviews-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.cap-stamp {
+  transform: rotate(-4deg);
+  border: 2px solid #FF5B2E;
+  color: #FF5B2E;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-family: "Geist Mono", "Courier New", monospace;
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1.4;
+}
+
+.cap-reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 36px 28px;
+  margin-top: 56px;
+}
+
+.cap-polaroid {
+  position: relative;
+  color: #121212;
+  background: #FFFFFF;
+  border: 1px solid #121212;
+  border-radius: 18px;
+  padding: 14px 14px 20px;
+  box-shadow: 6px 6px 0 #121212;
+}
+
+.cap-polaroid-tag {
+  position: absolute;
+  top: 14px;
+  right: -10px;
+  transform: rotate(8deg);
+  background: #FF5B2E;
+  color: #121212;
+  font-family: "Geist Mono", "Courier New", monospace;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.cap-polaroid-photo {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  background: #E6E6E0;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Geist Mono", "Courier New", monospace;
+  font-size: 12px;
+  color: #4A4A45;
+}
+
+.cap-polaroid-quote {
+  margin: 16px 4px 0;
+  font-size: 17px;
+  line-height: 1.5;
+  color: #121212;
+}
+
+.cap-polaroid-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  margin: 16px 4px 0;
+  padding-top: 12px;
+  border-top: 1px dashed #BDBDB6;
+}
+
+.cap-polaroid-name {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.cap-polaroid-role {
+  margin: 0;
+  font-family: "Geist Mono", "Courier New", monospace;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #4A4A45;
+}
+
+.cap-reviews-note {
+  margin: 48px 0 0;
+  font-family: "Geist Mono", "Courier New", monospace;
+  font-size: 13px;
+  color: #BDBDB6;
+}
+
+/* Hiring steps */
+.cap-hiring {
+  padding: 96px 0;
+}
+
+.cap-hiring-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 28px;
+  margin-top: 44px;
+}
+
+.cap-hiring-step {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-top: 20px;
+  border-top: 2px solid #121212;
+}
+
+.cap-hiring-badge {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #121212;
+  color: #F4F4F1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.cap-hiring-badge.org {
+  background: #FF5B2E;
+  color: #121212;
+}
+
+.cap-hiring-step h3 {
+  margin: 0;
+  font-size: 21px;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.cap-hiring-step p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.55;
+  color: #4A4A45;
+}
+
+/* Life at Growth Pod */
+.cap-life {
+  padding: 24px 0 96px;
+}
+
+.cap-life-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 40px;
+}
+
+.cap-life-slot {
+  height: 260px;
+  background: #E6E6E0;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Geist Mono", "Courier New", monospace;
+  font-size: 12px;
+  color: #4A4A45;
+}
+
+.cap-life-slot.wide {
+  grid-column: span 2;
+}
+
+/* Pitch CTA */
+.cap-pitch {
+  padding: 0 24px 24px;
+}
+
+.cap-pitch-box {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: #121212;
+  color: #F4F4F1;
+  border-radius: 28px;
+  padding: clamp(40px, 6vw, 80px);
+}
+
+.cap-pitch-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 20px;
+  letter-spacing: -0.02em;
+  color: #F4F4F1;
+}
+
+.cap-pitch-brand svg {
+  width: 28px;
+  height: auto;
+}
+
+.cap-pitch-box h2 {
+  margin: 36px 0 0;
+  font-size: clamp(40px, 6vw, 80px);
+  line-height: 0.98;
+  letter-spacing: -0.05em;
+  font-weight: 700;
+  max-width: none;
+}
+
+.cap-pitch-sub {
+  margin: 20px 0 0;
+  font-size: 19px;
+  line-height: 1.5;
+  color: #BDBDB6;
+  max-width: 560px;
+}
+
+.cap-pitch-ctas {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 32px;
+}
+
+.cap-btn-org-bold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #FF5B2E;
+  color: #121212 !important;
+  padding: 16px 26px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.cap-btn-out-light {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #F4F4F1 !important;
+  border: 2px solid #F4F4F1;
+  padding: 14px 24px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+/* Footer */
+.cap-footer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 24px 32px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-family: "Geist Mono", "Courier New", monospace;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #4A4A45;
+}
+
+@media (max-width: 760px) {
+  .cap-mosaic {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cap-life-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cap-life-slot.wide {
+    grid-column: span 1;
+  }
+
+  .cap-role-right {
+    justify-content: flex-start;
+  }
+}
+
