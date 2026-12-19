@@ -7,6 +7,13 @@
   overflow-x: clip;
 }
 
+.crp-page,
+.crp-page *,
+.crp-page *::before,
+.crp-page *::after {
+  box-sizing: border-box;
+}
+
 .crp-page a {
   color: inherit;
   text-decoration: none;
@@ -677,6 +684,9 @@
     min-width: 0;
     max-width: 100%;
   }
+  .crp-hero-left h1 {
+    font-size: clamp(38px, 11vw, 52px);
+  }
   .crp-hero-ctas {
     flex-direction: column;
     align-items: stretch;
@@ -685,13 +695,15 @@
   .crp-btn-out,
   .crp-brands-cta {
     width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
   }
   .crp-rules {
     padding: 22px 20px;
   }
   .crp-steps-grid {
     padding: 28px 20px;
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 18px;
   }
   .crp-campaigns,
@@ -700,10 +712,10 @@
     padding: 56px 0;
   }
   .crp-camp-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .crp-form {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     padding: 20px;
   }
   .crp-brands-box {
