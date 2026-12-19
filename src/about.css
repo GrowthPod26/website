@@ -322,9 +322,14 @@
 .abp-quotes {
   margin-top: 28px;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
   gap: 14px;
   max-width: 560px;
+}
+
+.abp-quotes > *,
+.abp-life > * {
+  min-width: 0;
 }
 
 .abp-quote-card {

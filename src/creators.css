@@ -167,8 +167,14 @@
   margin: 0 auto;
   padding: 36px 24px;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
   gap: 28px;
+}
+
+.crp-steps-grid > *,
+.crp-camp-grid > *,
+.crp-form > * {
+  min-width: 0;
 }
 
 .crp-step-num {
@@ -243,7 +249,7 @@
 
 .crp-camp-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
   gap: 20px;
 }
 
@@ -435,7 +441,7 @@
   border-radius: 20px;
   padding: 28px;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
   gap: 16px;
 }
 

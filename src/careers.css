@@ -166,6 +166,7 @@
 
 /* Ticker */
 .cap-ticker {
+  max-width: 100%;
   background: #121212;
   color: #F4F4F1;
   padding: 18px 0;
@@ -198,9 +199,16 @@
 
 .cap-work-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
   gap: 16px;
   margin-top: 40px;
+}
+
+.cap-work-grid > *,
+.cap-hiring-grid > *,
+.cap-life-grid > *,
+.cap-mosaic > * {
+  min-width: 0;
 }
 
 .cap-work-card {
@@ -351,8 +359,9 @@
 }
 
 .cap-reviews-grid {
+  max-width: 100%;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr));
   gap: 36px 28px;
   margin-top: 56px;
 }
@@ -441,7 +450,7 @@
 
 .cap-hiring-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
   gap: 28px;
   margin-top: 44px;
 }
