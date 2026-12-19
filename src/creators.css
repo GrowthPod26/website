@@ -636,19 +636,54 @@
   color: #4A4A45;
 }
 
+@media (max-width: 1024px) {
+  .crp-wrap {
+    padding: 0 28px;
+  }
+  .crp-rules {
+    flex: 1 1 100%;
+  }
+  .crp-camp-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 640px) {
+  .crp-wrap {
+    padding: 0 20px;
+  }
   .crp-hero {
     padding: 48px 0 40px;
   }
-
+  .crp-hero-ctas {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .crp-btn-org,
+  .crp-btn-out,
+  .crp-brands-cta {
+    width: 100%;
+  }
+  .crp-steps-grid {
+    padding: 28px 20px;
+  }
   .crp-campaigns,
   .crp-apply,
   .crp-faq {
     padding: 56px 0;
   }
-
+  .crp-camp-grid {
+    grid-template-columns: 1fr;
+  }
+  .crp-form {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
   .crp-brands-box {
     padding: 36px 24px;
+  }
+  .crp-footer {
+    padding: 20px 20px 28px;
   }
 }
 

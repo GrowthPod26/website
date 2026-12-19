@@ -124,30 +124,87 @@ const Bullets = ({ items }) => (
 );
 
 function Header({ page, onNavigate }) {
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  useEffect(() => {
+    const onKey = (e) => {
+      if (e.key === "Escape") setMenuOpen(false);
+    };
+    const onResize = () => {
+      if (window.innerWidth > 960) setMenuOpen(false);
+    };
+    window.addEventListener("keydown", onKey);
+    window.addEventListener("resize", onResize);
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      window.removeEventListener("resize", onResize);
+    };
+  }, []);
+
   const goSection = (e, id) => {
     e.preventDefault();
+    setMenuOpen(false);
     onNavigate("home", id);
   };
 
   const goCareer = (e) => {
     e.preventDefault();
+    setMenuOpen(false);
     onNavigate("career");
   };
 
   const goContent = (e) => {
     e.preventDefault();
+    setMenuOpen(false);
     onNavigate("content");
   };
 
   const goAbout = (e) => {
     e.preventDefault();
+    setMenuOpen(false);
     onNavigate("about");
   };
 
   const goCreators = (e) => {
     e.preventDefault();
+    setMenuOpen(false);
     onNavigate("creators");
   };
+
+  const navItems = (
+    <>
+      <a href="#home" onClick={(e) => goSection(e, "home")}>Home</a>
+      <a
+        href="#career"
+        className={page === "career" ? "active" : ""}
+        onClick={goCareer}
+      >
+        Career
+      </a>
+      <a
+        href="#content"
+        className={page === "content" ? "active" : ""}
+        onClick={goContent}
+      >
+        Content
+      </a>
+      <a
+        href="#creators"
+        className={page === "creators" ? "active" : ""}
+        onClick={goCreators}
+      >
+        Creators
+      </a>
+      <a href="#services" onClick={(e) => goSection(e, "services")}>Services</a>
+      <a
+        href="#about"
+        className={page === "about" ? "active" : ""}
+        onClick={goAbout}
+      >
+        About
+      </a>
+    </>
+  );
 
   return (
     <header>
@@ -158,39 +215,36 @@ function Header({ page, onNavigate }) {
             Growth Pod
           </a>
           <div className="links">
-            <a href="#home" onClick={(e) => goSection(e, "home")}>Home</a>
-            <a
-              href="#career"
-              className={page === "career" ? "active" : ""}
-              onClick={goCareer}
-            >
-              Career
-            </a>
-            <a
-              href="#content"
-              className={page === "content" ? "active" : ""}
-              onClick={goContent}
-            >
-              Content
-            </a>
-            <a
-              href="#creators"
-              className={page === "creators" ? "active" : ""}
-              onClick={goCreators}
-            >
-              Creators
-            </a>
-            <a href="#services" onClick={(e) => goSection(e, "services")}>Services</a>
-            <a
-              href="#about"
-              className={page === "about" ? "active" : ""}
-              onClick={goAbout}
-            >
-              About
-            </a>
+            {navItems}
             <a className="btn sm org" href={CAL}>Book a call</a>
           </div>
+          <div className="nav-actions">
+            <a className="btn sm org" href={CAL}>Book a call</a>
+            <button
+              type="button"
+              className={`nav-toggle${menuOpen ? " open" : ""}`}
+              aria-label={menuOpen ? "Close menu" : "Open menu"}
+              aria-expanded={menuOpen}
+              aria-controls="mobile-nav-drawer"
+              onClick={() => setMenuOpen((prev) => !prev)}
+            >
+              <span />
+              <span />
+              <span />
+            </button>
+          </div>
         </nav>
+
+        {menuOpen && (
+          <div id="mobile-nav-drawer" className="mobile-menu" role="navigation" aria-label="Mobile navigation">
+            <div className="mobile-menu-links">
+              {navItems}
+            </div>
+            <a className="btn org mobile-menu-cta" href={CAL} onClick={() => setMenuOpen(false)}>
+              Book a discovery call <Arrow />
+            </a>
+          </div>
+        )}
       </div>
     </header>
   );

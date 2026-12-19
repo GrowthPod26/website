@@ -606,6 +606,18 @@
   color: #4A4A45;
 }
 
+@media (max-width: 1024px) {
+  .cap-wrap {
+    padding: 0 28px;
+  }
+  .cap-life-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .cap-life-slot.wide {
+    grid-column: span 2;
+  }
+}
+
 @media (max-width: 760px) {
   .cap-mosaic {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -621,6 +633,44 @@
 
   .cap-role-right {
     justify-content: flex-start;
+  }
+}
+
+@media (max-width: 640px) {
+  .cap-wrap {
+    padding: 0 20px;
+  }
+  .cap-hero {
+    padding: 48px 0 40px;
+  }
+  .cap-hero-ctas,
+  .cap-pitch-ctas {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .cap-btn-org,
+  .cap-btn-out,
+  .cap-btn-org-bold,
+  .cap-btn-out-light {
+    width: 100%;
+  }
+  .cap-work,
+  .cap-roles,
+  .cap-reviews,
+  .cap-hiring {
+    padding: 56px 0;
+  }
+  .cap-life {
+    padding: 20px 0 56px;
+  }
+  .cap-polaroid {
+    transform: none !important;
+  }
+  .cap-pitch {
+    padding: 0 20px 20px;
+  }
+  .cap-footer {
+    padding: 20px 20px 28px;
   }
 }
 

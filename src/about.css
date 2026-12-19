@@ -682,6 +682,20 @@
   color: #4A4A45;
 }
 
+@media (max-width: 1024px) {
+  .abp-wrap {
+    padding: 0 28px;
+  }
+  .abp-row {
+    grid-template-columns: 112px minmax(0, 1fr);
+    gap: 20px;
+  }
+  .abp-life {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 200px;
+  }
+}
+
 @media (max-width: 760px) {
   .abp-row {
     grid-template-columns: 52px minmax(0, 1fr);
@@ -691,7 +705,7 @@
   }
   .abp-life {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-auto-rows: 180px;
+    grid-auto-rows: 170px;
   }
   .abp-hero {
     padding: 44px 0 36px;
@@ -704,6 +718,27 @@
   }
   .abp-banner {
     padding: 32px 24px;
+  }
+}
+
+@media (max-width: 640px) {
+  .abp-wrap {
+    padding: 0 20px;
+  }
+  .abp-row {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .abp-life {
+    grid-template-columns: 1fr;
+    grid-auto-rows: 200px;
+  }
+  .abp-banner-btn {
+    width: 100%;
+    text-align: center;
+  }
+  .abp-footer {
+    padding: 20px 20px 28px;
   }
 }
 

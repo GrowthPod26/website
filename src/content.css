@@ -544,22 +544,50 @@
 }
 
 @media (max-width: 1024px) {
+  .cp-wrap {
+    padding: 0 28px;
+  }
   .cp-stage-inner {
     justify-content: center;
+  }
+  .cp-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 @media (max-width: 640px) {
+  .cp-wrap {
+    padding: 0 20px;
+  }
   .cp-hero {
     padding: 40px 0 32px;
+  }
+  .cp-stage {
+    padding: 48px 0;
   }
   .cp-phone {
     width: 100%;
     max-width: 340px;
-    height: 660px;
+    height: 640px;
   }
   .cp-grid-section {
     padding: 56px 0;
+  }
+  .cp-grid {
+    grid-template-columns: 1fr;
+  }
+  .cp-banner-wrap {
+    padding: 0 20px 20px;
+  }
+  .cp-banner {
+    padding: 32px 22px;
+  }
+  .cp-banner-btn {
+    width: 100%;
+    text-align: center;
+  }
+  .cp-footer {
+    padding: 20px 20px 28px;
   }
 }
 
